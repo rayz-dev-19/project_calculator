@@ -1,0 +1,81 @@
+.cal-border {
+    display: flex;
+    width: 500px;
+    height: 720px;
+    border-radius: 70px;
+    border: 5px inset;
+    background-color: rgb(210, 209, 209);
+    margin: auto;
+}
+
+.container {
+    margin: auto;
+    width: 450px;
+    height: 650px;
+    margin-top: 60px;
+}
+
+.screen {
+    width: 100%;
+    height: 40px;
+    font-size: 30px;
+}
+
+button {}
+
+.keypad {
+    height: 600px;
+    width: 450px;
+
+}
+
+.first {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+    min-width: 450px;
+    min-height: 130px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+#fir-but {
+    min-width: 80px;
+    max-height: 60px;
+    font-size: 20px;
+    padding: 20px;
+}
+
+.second {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+    max-width: 327px;
+    min-height: 130px;
+}
+
+#sec-but {
+    min-width: 80px;
+    max-height: 60px;
+    font-size: 20px;
+    padding: 20px;
+}
+
+.third {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.sec{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+#thi {
+    width: 80px;
+    font-size: 33px;
+}
