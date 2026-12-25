@@ -13,32 +13,32 @@
 
     <div class="cal-border">
         <div class="container">
-            <input class="screen" type="text" inputmode="text" aria-label="Calculator display">
+            <input class="screen" type="text" inputmode="decimal" aria-label="Calculator display" readonly>
             <div class="keypad">
                 <div class="first">
-                    <button id="fir-but">AC</button>
-                    <button id="fir-but">⌫</button>
-                    <button id="fir-but">÷</button>
-                    <button id="fir-but">+</button>
-                    <button id="fir-but">7</button>
-                    <button id="fir-but">8</button>
-                    <button id="fir-but">9</button>
-                    <button id="fir-but">-</button>
+                    <button class="fir-but" data-action="clear">AC</button>
+                    <button class="fir-but" data-action="backspace">⌫</button>
+                    <button class="fir-but" data-operator="÷">÷</button>
+                    <button class="fir-but" data-operator="+">+</button>
+                    <button class="fir-but" data-digit="7">7</button>
+                    <button class="fir-but" data-digit="8">8</button>
+                    <button class="fir-but" data-digit="9">9</button>
+                    <button class="fir-but" data-operator="-">-</button>
                 </div>
                 <div class="sec">
                 <div class="second">
-                    <button id="sec-but">4</button>
-                    <button id="sec-but">5</button>
-                    <button id="sec-but">6</button>
-                    <button id="sec-but">1</button>
-                    <button id="sec-but">2</button>
-                    <button id="sec-but">3</button>
-                    <button id="sec-but">0</button>
-                    <button id="sec-but">.</button>
-                    <button id="sec-but">×</button>
+                    <button class="sec-but" data-digit="4">4</button>
+                    <button class="sec-but" data-digit="5">5</button>
+                    <button class="sec-but" data-digit="6">6</button>
+                    <button class="sec-but" data-digit="1">1</button>
+                    <button class="sec-but" data-digit="2">2</button>
+                    <button class="sec-but" data-digit="3">3</button>
+                    <button class="sec-but" data-digit="0">0</button>
+                    <button class="sec-but" data-action="decimal">.</button>
+                    <button class="sec-but" data-operator="*">×</button>
                 </div>
                 <div class="third">
-                    <button id="thi">=</button>
+                    <button class="thi" data-action="equals">=</button>
                 </div>
             </div>
             </div>

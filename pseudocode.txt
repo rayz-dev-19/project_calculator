@@ -1,1 +1,4 @@
 -Create the calculator using HTML's divs and buttons.
+-Build the functions and variable needed in the js file.
+-append the digits, operators and the actions.
+-set the machine state.
