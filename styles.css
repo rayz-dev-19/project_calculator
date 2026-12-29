@@ -21,7 +21,6 @@
     font-size: 30px;
 }
 
-button {}
 
 .keypad {
     height: 600px;
@@ -37,7 +36,7 @@ button {}
     min-width: 450px;
     min-height: 130px;
     margin-top: 50px;
-    margin-bottom: 50px;
+    margin-bottom: 40px;
 }
 
 .fir-but {
@@ -78,4 +77,37 @@ button {}
 .thi {
     width: 80px;
     font-size: 33px;
+}
+
+#divide {
+    background-color: rgb(213, 139, 0);
+    color: white;
+    font-size: 30px;
+    padding-top: 13px;
+}
+
+#plus {
+    background-color: rgb(213, 139, 0);
+    color: white;
+    font-size: 30px;
+    padding-top: 13px;
+}
+
+#minus {
+    background-color: rgb(213, 139, 0);
+    color: white;
+    font-size: 35px;
+    padding-top: 8px;
+}
+
+#multip {
+    background-color: rgb(213, 139, 0);
+    color: white;
+    font-size: 30px;
+    padding-top: 13px;
+}
+
+#equa {
+    background-color: rgb(94, 201, 0);
+    color: white;
 }
